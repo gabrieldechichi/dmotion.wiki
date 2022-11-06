@@ -82,4 +82,4 @@ This component is provided by DMotion, and it's the only thing you need if all y
 
 ### 5. Conclusion
 
-This section explained how to setup a model for DMotion, and how to play a clip without writing any code. In the next section you'll learn about Animation Events.
+This section explained how to setup a model for DMotion, and how to play a clip without writing any code. In the [next section](https://github.com/gamedev-pro/dmotion/wiki/Getting-Started:-Animation-Events) you'll learn about Animation Events.
