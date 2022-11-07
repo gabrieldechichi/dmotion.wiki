@@ -1,1 +1,1 @@
-### Check out DMotion Pro in the [Asset Store](https://github.com/gamedev-pro/dmotion).
+### (Coming soon) Check out DMotion Pro in the Asset Store.
