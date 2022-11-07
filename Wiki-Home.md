@@ -1,1 +1,0 @@
-You can check out the the Getting Started tutorials [here](https://github.com/gamedev-pro/dmotion/wiki/Getting-Started-Pt1-:-The-Basics).
